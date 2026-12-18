@@ -1,0 +1,39 @@
+name: 同步油猴更新信息
+on:
+  push:
+    branches: [main]
+    paths:
+      - x-assistant.user.js
+      - x-assistant.meta.js
+      - scripts/sync-meta.mjs
+      - .github/workflows/update.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: x-assistant-update
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: 校验脚本并生成更新信息
+        run: |
+          node scripts/sync-meta.mjs
+          node scripts/sync-meta.mjs --check
+      - name: 提交有变化的版本信息
+        run: |
+          git add -- x-assistant.user.js x-assistant.meta.js
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "同步油猴元数据和关于窗口版本"
+          git push origin HEAD:main
