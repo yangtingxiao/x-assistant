@@ -9,7 +9,7 @@ X 助手是一款在浏览器中运行的 Tampermonkey 用户脚本，可恢复�
 >
 > **使用本脚本即表示你已阅读、理解并同意本声明。** 使用风险由你自行承担。在适用法律允许的范围内，作者对因使用本脚本造成的账号受限、数据丢失或其他损失不承担任何责任。
 
-**[安装 X 助手](https://raw.githubusercontent.com/yangtingxiao/x-assistant/main/x-assistant.user.js)** · [安装说明](#安装和更新) · [更新记录](CHANGELOG.md) · [反馈问题](https://github.com/yangtingxiao/x-assistant/issues) · [作者 Shawn Young](https://x.com/yangtingxiao)
+**[安装油猴](https://www.tampermonkey.net/?locale=zh_CN)** · **[安装 X 助手](https://raw.githubusercontent.com/yangtingxiao/x-assistant/main/x-assistant.user.js)** · [安装说明](#安装和更新) · [更新记录](CHANGELOG.md) · [反馈问题](https://github.com/yangtingxiao/x-assistant/issues) · [作者 Shawn Young](https://x.com/yangtingxiao)
 
 ## 功能介绍
 
@@ -48,11 +48,26 @@ X 助手是一款在浏览器中运行的 Tampermonkey 用户脚本，可恢复�
 
 ## 安装和更新
 
-1. 在浏览器中安装 [Tampermonkey](https://www.tampermonkey.net/)，按扩展提示启用用户脚本。
-2. 点击上方的「安装 X 助手」，核对脚本来源后确认安装。已安装旧版的用户可通过同一链接更新一次，保留一份启用的脚本即可。
-3. 刷新已登录的 [X 页面](https://x.com/home)。打开「关于」可以查看脚本版本。
+### 油猴是什么？
 
-开启 Tampermonkey 的脚本更新检查后，它会按设定的间隔读取版本信息，发现新版时从本仓库下载脚本。也可以在 Tampermonkey 管理面板手动检查更新。请保留默认更新地址。
+[Tampermonkey（篡改猴，常称油猴）](https://www.tampermonkey.net/?locale=zh_CN) 是管理用户脚本的浏览器扩展。它负责安装、运行和更新脚本。X 助手是其中一个脚本，打开 X 网页时，油猴会自动运行它，在页面上显示助手面板。
+
+### 第一步　安装油猴
+
+选择当前浏览器对应的官方商店，安装 Tampermonkey。已安装并启用油猴的用户可以直接跳到第二步。
+
+[Chrome 应用商店](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo) · [Microsoft Edge 加载项](https://microsoftedge.microsoft.com/addons/detail/iikmkjmpaadaobahmlepeloendndfphd) · [Firefox 附加组件](https://addons.mozilla.org/firefox/addon/tampermonkey/) · [其他浏览器及官网](https://www.tampermonkey.net/?locale=zh_CN)
+
+如果 Chrome 或 Edge 提示缺少运行权限，请在扩展管理页面打开 Tampermonkey 的「详细信息」，开启「允许用户脚本」。找不到该开关时，请查看[油猴官方权限说明](https://www.tampermonkey.net/faq.php?locale=zh_CN&q=Q209)。
+
+### 第二步　安装 X 助手
+
+1. 点击 **[安装 X 助手](https://raw.githubusercontent.com/yangtingxiao/x-assistant/main/x-assistant.user.js)**，在油猴弹出的安装页面核对脚本名称和来源，确认安装。
+2. 打开或刷新已登录的 [X 首页](https://x.com/home)。看到「X 助手」面板后，点击「关于」即可查看版本。
+
+### 更新脚本
+
+已安装旧版的用户可通过上方的安装链接更新一次，保留一份启用的脚本即可。开启油猴的脚本更新检查后，它会按设定的间隔读取版本信息，发现新版时从本仓库下载脚本。也可以在油猴管理面板手动检查更新。请保留默认更新地址。
 
 ## 数据与隐私
 
